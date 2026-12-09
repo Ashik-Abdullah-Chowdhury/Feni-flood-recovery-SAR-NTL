@@ -1,0 +1,7 @@
+metric,value,unit,note
+flood_area,202,km2,Sentinel-1 change detection; August 2024 flood; Feni District
+flood_threshold,4.25,dB,Flooded where backscatter before minus after exceeds this
+rwi_points_in_district,189,count,Meta RWI points inside the district boundary
+rwi_points_in_flood_mask,26,count,Points with complete NTL recovery and population values (regression sample)
+ntl_recovery_min,-0.40,index,Lowest value shown in the NTL recovery map
+ntl_recovery_max,1.40,index,Highest value shown in the NTL recovery map

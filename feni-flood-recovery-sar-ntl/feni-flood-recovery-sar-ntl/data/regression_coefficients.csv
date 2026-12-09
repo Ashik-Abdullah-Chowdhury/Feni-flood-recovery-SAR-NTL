@@ -1,0 +1,4 @@
+term,symbol,coefficient
+Intercept,b0,0.520
+Population density,b1,-0.0139
+Wealth index (RWI),b2,0.318

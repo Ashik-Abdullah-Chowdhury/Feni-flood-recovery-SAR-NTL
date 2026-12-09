@@ -1,5 +1,0 @@
-dataset,earth_engine_id,provider,spatial_resolution,period_used,variable
-Sentinel-1 SAR GRD,COPERNICUS/S1_GRD,ESA Copernicus,10 m,Jul-Aug 2024 (VV; ascending; IW),Flood extent
-VIIRS Black Marble nighttime lights,NASA/VIIRS/002/VNP46A2,NASA,~500 m,Jan 2024 - Jun 2025,NTL recovery index
-WorldPop gridded population,WorldPop/GP/100m/pop,WorldPop,~100 m,2020,Population density
-Relative Wealth Index,uploaded asset (Meta Data for Good),Meta Data for Good,2.4 km (points),Static,Wealth index

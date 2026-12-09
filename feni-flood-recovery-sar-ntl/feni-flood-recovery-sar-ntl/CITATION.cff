@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or workflow, please cite it as below."
+title: "Flood inundation mapping and post-flood recovery assessment in Feni District, Bangladesh using Sentinel-1 SAR and night-time light analysis on Google Earth Engine"
+type: software
+authors:
+  - family-names: Chowdhury
+    given-names: Ashik Abdullah
+    affiliation: "University of Chittagong, Bangladesh"
+  - family-names: Meajee
+    given-names: Md. Raihan
+    affiliation: "University of Chittagong, Bangladesh"
+  - family-names: Islam
+    given-names: Md. Mahdi
+    affiliation: "University of Chittagong, Bangladesh"
+  - family-names: Moula
+    given-names: Md. Moktader
+    affiliation: "University of Chittagong, Bangladesh"
+license: MIT
+keywords:
+  - flood mapping
+  - Sentinel-1
+  - night-time lights
+  - Google Earth Engine
+  - Bangladesh
